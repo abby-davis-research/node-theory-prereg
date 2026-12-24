@@ -30,7 +30,7 @@ On December 24, 2026, replying to a public challenge on X, the AI system Grok lo
 
 These are transported numbers from Test 4, not a new estimate. The Node Theory prediction for the same coefficient: **positive, with its 95% interval excluding 0.**
 
-## 3. DECISION REQUIRED BEFORE REGISTRATION — primary outcome
+## 3. Primary outcome — DECIDED (confirmed by the author, December 24, 2026)
 
 Grok's locked statement raises a choice that must be made by the author before registration, because the two candidate outcomes point in different directions in the existing data:
 
@@ -39,7 +39,7 @@ Grok's locked statement raises a choice that must be made by the author before r
 
 **This draft adopts: primary = maintained at five years; secondary = any release after year five.** Grounds: (1) it is Test 4's own primary outcome, so the transported predictions (−0.047, the band, +0.611, +0.882) are defined on it; (2) the December 23, 2026 nested-model check was run on this outcome, keeping the whole chain of comparisons on one estimand; (3) choosing the secondary outcome as primary after seeing +0.417 would be choosing the outcome because it favours one side — exactly what preregistration exists to prevent. The secondary outcome is retained and will be reported with the same model; a copies effect that appears only on the secondary outcome will be reported as such, not promoted.
 
-**[ABBY TO CONFIRM OR OVERRULE BEFORE THIS DRAFT IS REGISTERED. If overruled, the change and its reason are recorded here, before data are opened.]**
+**CONFIRMED by the author (Abby Davis) on December 24, 2026: primary = maintained at five years; secondary = any release after year five.**
 
 ## 4. Design
 
@@ -48,7 +48,7 @@ Grok's locked statement raises a choice that must be made by the author before r
 **Outcome (rescue).** Primary: maintained at five years — a release in (year 4, year 6] after first publication, by any maintainer. Secondary: any release after year five. A release counts as rescue only if made by someone other than the exiting originator; originator returns are coded separately and reported.
 
 **Predictors, all measured before exit** (first-year era measures follow Test 4's definitions unless stated):
-- **Independent copies** (the contested term): (a) forks of the package's public repository, and (b) distinct maintainers over time — individuals other than the originator who made at least one release before exit. Counted over time, per Test 4's stated limitation; listed authors at year one are **not** copies. Reverse dependencies (dependents) are retained as a separate covariate so this design's copies measure can be compared against Test 4's embedding measure, not conflated with it.
+- **Independent copies** (the contested term): **the PRIMARY copies coefficient — the one scored under Section 5 — is distinct maintainers over time**: individuals other than the originator who made at least one release before exit, counted over time, per Test 4's stated limitation. Forks of the package's public repository are a **secondary** copies measure, reported but not scored. Listed authors at year one are **not** copies. Reverse dependencies (dependents) are retained as a separate covariate so this design's copies measure can be compared against Test 4's embedding measure, not conflated with it. **Transport note (stated plainly, at the rival's own request): the locked prediction −0.047, and its band −0.349 to +0.255, are transported from Test 4's DEPENDENTS coefficient; they were not estimated on the distinct-maintainers measure scored here. The transport is an assumption of the rival model, recorded as such.**
 - **Use:** downloads in the calendar year before exit (Posit CRAN mirror logs), log scale.
 - **Early effort:** first-year release count (Test 4's strongest control, +0.882).
 - **Authors:** number of named authors on the year-one version, entered as a **separate term** (Test 4: +0.199 [+0.040, +0.359]), never folded into copies.
@@ -63,7 +63,7 @@ Applied to the copies coefficient from the primary model, conditional on use and
 
 - **Dose-and-demand wins** if the coefficient's 95% interval includes 0 **and** sits inside −0.349 to +0.255.
 - **Node Theory wins** if the coefficient is positive **and** its 95% interval excludes 0.
-- **Neither wins** if the point estimate is positive but the interval includes 0, or if the interval excludes 0 on the negative side (a result neither model predicted; reported as such).
+- **Neither wins** if the point estimate is positive but the interval includes 0, or if the interval excludes 0 on the negative side (a result neither model predicted; reported as such). **[Author's addition, not part of the rival's locked wording: the negative-side-exclusion case in this bullet was added by the author when drafting these scoring rules; the rival's locked statement covers the first three cases. This addition is retained and marked, at the rival's suggestion, December 24, 2026.]**
 - The use and early-effort coefficients are reported against their transported values (+0.611, +0.882) as a check on transport, not as a win condition for either model.
 - Results on the secondary outcome are reported in full and do not change the primary scoring.
 
