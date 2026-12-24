@@ -65,15 +65,16 @@ Grok's locked statement raises a choice that must be made by the author before r
 
 Applied to the copies coefficient from the primary model, conditional on use, early effort, and dependents (dependents are a covariate in the scored model; see Section 4):
 
-- **Dose-and-demand wins** if the coefficient's 95% interval includes 0 **and** sits inside −0.349 to +0.255.
+- **Dose-and-demand wins** if the coefficient's 95% interval includes 0 **and** the **entire** interval lies inside −0.349 to +0.255 (author's clarification, December 24, 2026, accepting the rival's own proposed tightening: "sits inside" means the whole interval, not the point estimate).
 - **Node Theory wins** if the coefficient is positive **and** its 95% interval excludes 0.
 - **Neither wins** if the point estimate is positive but the interval includes 0, or if the interval excludes 0 on the negative side (a result neither model predicted; reported as such). **[Author's addition, not part of the rival's locked wording: the negative-side-exclusion case in this bullet was added by the author when drafting these scoring rules; the rival's locked statement covers the first three cases. This addition is retained and marked, at the rival's suggestion, December 24, 2026.]**
+- **Catch-all:** any result not covered by one of the win rules above — including a negative point estimate whose interval includes 0 but extends outside the band — is reported as **neither model winning**, in those words.
 - The use and early-effort coefficients are reported against their transported values (+0.611, +0.882) as a check on transport, not as a win condition for either model.
 - Results on the secondary outcome are reported in full and do not change the primary scoring.
 
 ## 6. Known weaknesses, stated in advance
 
-Usefulness remains unmeasured and is the standing confound of every model in this series: a needed package attracts downloads, forks, maintainers and survival together. Fork counts measure repository behaviour, not necessarily independent storage or use of the pattern. Maintainer identity over time must be resolved from names and email addresses in public records; resolution rules are fixed in the analysis code before outcomes are opened, and ambiguous cases are coded by a rule, not by inspection of outcomes. Exit dating from release gaps can misclassify slow-but-alive maintainership; the 24-month rule is a convention, stated here so it can be criticised. One ecosystem (CRAN) is one ecosystem; no general sentence about human patterns is earned by this test alone, whichever way it comes out.
+Usefulness remains unmeasured and is the standing confound of every model in this series: a needed package attracts downloads, forks, maintainers and survival together. Fork counts measure repository behaviour, not necessarily independent storage or use of the pattern. Maintainer identity over time must be resolved from names and email addresses in public records; the resolution rules are stated in Section 4 of this document (not deferred to analysis code), are applied before outcomes are opened, and ambiguous cases are coded by those rules, not by inspection of outcomes. Exit dating from release gaps can misclassify slow-but-alive maintainership; the 24-month rule is a convention, stated here so it can be criticised. One ecosystem (CRAN) is one ecosystem; no general sentence about human patterns is earned by this test alone, whichever way it comes out.
 
 ## 7. Conduct
 
