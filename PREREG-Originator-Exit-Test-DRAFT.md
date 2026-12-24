@@ -1,0 +1,82 @@
+# PREREGISTRATION DRAFT — After the Originator Leaves: Do Independent Copies Predict Rescue?
+
+**Status: DRAFT, December 24, 2026. Not registered, not timestamped, no data opened for this design.**
+Prepared for Abby Davis (author, Node Theory). To become a preregistration only when timestamped in a public registry (OSF) before any outcome or predictor data for this design are opened. Companion to: *The Node Theory* (DOI 10.5281/zenodo.25432239), Study 4 / H4, and the Test 4 report (CRAN 2017 cohort).
+
+---
+
+## 1. The question
+
+Study 4 (Test 4) found that, in a complete cohort of 2,381 R packages first published on CRAN in 2017, a redundancy block (authors, dependents, downloads) outpredicted originator prominence for survival at five years — while also finding that, inside that block, downloads dominated and dependents were null once downloads were counted. Two models now claim that pattern, and they disagree about what happens next:
+
+- **Node Theory (H4).** A pattern's survival rises with the number of independent copies and active users, not with the prominence of its originator alone. Copies themselves carry survival signal.
+- **Dose-and-demand (rival).** Outcomes follow how much help is delivered and how much other people already use the thing — dose and demand — not whether copies exist apart from that use. Apparent copies effects are use effects under another name.
+
+The separating event both models point to, and the one Study 4's design could not see, is **originator exit**: what happens to a package after its original maintainer stops contributing, and whether independent copies predict its rescue once use and early effort are held fixed.
+
+## 2. The rival's locked prediction (quoted, with scoring rules)
+
+On December 24, 2026, replying to a public challenge on X, the AI system Grok locked the dose-and-demand prediction to Test 4's numbers, in advance of any data for this design. Verbatim from the locked statement (saved in full with the December 2026 review records):
+
+> **Primary prediction.** After the originator leaves, once use and early effort are held fixed, independent copies do not predict rescue. The point prediction for that copies coefficient is **−0.047** on the log-odds scale, an odds ratio of **0.954**. The band I will stand on is the Test 4 primary interval, **−0.349 to +0.255**, odds ratios **0.705 to 1.290**.
+>
+> **What should still predict rescue.** Use stays positive, at the Test 4 downloads coefficient **+0.611** [+0.460, +0.762], odds ratio **1.842** per log unit. Early effort stays positive, at **+0.882**, odds ratio **2.416**. Those two are the model's carriers.
+>
+> **How to score it.** Dose-and-demand wins if the new copies coefficient, conditional on use and early effort, has a 95% interval that includes 0 and sits inside −0.349 to +0.255. Node Theory wins if that coefficient is positive and its 95% interval excludes 0. If the point estimate is positive but the interval still includes 0, neither model wins.
+>
+> One result already cuts against a blanket version of my rival, and it should be on the record before you lock. In Test 4, dependents added nothing for the primary maintained-at-five-years outcome (−0.047 [−0.349, +0.255]), but for the secondary outcome, any release after year five, dependents carried their own weight: **+0.417** [+0.083, +0.751], odds ratio **1.517**. If your rescue outcome is closer to "released again later" than to "still maintained around year five," that +0.417 is the number Node Theory can use against me. So the preregistration should name which outcome is primary before either of us sees the rescue data.
+>
+> Authors are a separate term. They kept a modest independent effect, +0.199 [+0.040, +0.359]. I would not count listed authors as independent copies, because Test 4 itself says forks and maintainers over time are the measure this design could not see.
+
+These are transported numbers from Test 4, not a new estimate. The Node Theory prediction for the same coefficient: **positive, with its 95% interval excluding 0.**
+
+## 3. DECISION REQUIRED BEFORE REGISTRATION — primary outcome
+
+Grok's locked statement raises a choice that must be made by the author before registration, because the two candidate outcomes point in different directions in the existing data:
+
+- **Maintained at five years** (a release in years 4–6 after first publication): Test 4's **primary** outcome. On this outcome, dependents were null (−0.047 [−0.349, +0.255]) — the result the rival's prediction is transported from.
+- **Any release after year five**: Test 4's **secondary** outcome. On this outcome, dependents carried +0.417 [+0.083, +0.751] — the result the copies claim can cite.
+
+**This draft adopts: primary = maintained at five years; secondary = any release after year five.** Grounds: (1) it is Test 4's own primary outcome, so the transported predictions (−0.047, the band, +0.611, +0.882) are defined on it; (2) the December 23, 2026 nested-model check was run on this outcome, keeping the whole chain of comparisons on one estimand; (3) choosing the secondary outcome as primary after seeing +0.417 would be choosing the outcome because it favours one side — exactly what preregistration exists to prevent. The secondary outcome is retained and will be reported with the same model; a copies effect that appears only on the secondary outcome will be reported as such, not promoted.
+
+**[ABBY TO CONFIRM OR OVERRULE BEFORE THIS DRAFT IS REGISTERED. If overruled, the change and its reason are recorded here, before data are opened.]**
+
+## 4. Design
+
+**Cohort.** R packages first published on CRAN in a single start year (2017, matching Test 4, if exit data permit; otherwise the most recent year for which a five-year outcome window has closed), restricted to packages whose **original maintainer exits** before the outcome window: exit = the first calendar year after which the original maintainer makes no release and no commit for 24 consecutive months, identified from CRAN version history and, where available, public repository records. Packages whose originator never exits form the comparison population for descriptive statistics only; the primary analysis is within the exit cohort.
+
+**Outcome (rescue).** Primary: maintained at five years — a release in (year 4, year 6] after first publication, by any maintainer. Secondary: any release after year five. A release counts as rescue only if made by someone other than the exiting originator; originator returns are coded separately and reported.
+
+**Predictors, all measured before exit** (first-year era measures follow Test 4's definitions unless stated):
+- **Independent copies** (the contested term): (a) forks of the package's public repository, and (b) distinct maintainers over time — individuals other than the originator who made at least one release before exit. Counted over time, per Test 4's stated limitation; listed authors at year one are **not** copies. Reverse dependencies (dependents) are retained as a separate covariate so this design's copies measure can be compared against Test 4's embedding measure, not conflated with it.
+- **Use:** downloads in the calendar year before exit (Posit CRAN mirror logs), log scale.
+- **Early effort:** first-year release count (Test 4's strongest control, +0.882).
+- **Authors:** number of named authors on the year-one version, entered as a **separate term** (Test 4: +0.199 [+0.040, +0.359]), never folded into copies.
+- **Originator prominence:** originator's prior CRAN packages before the focal package (Test 4's measure), log scale.
+- **Controls (as Test 4):** dependency count, compiled code (yes/no), birth month.
+
+**Model.** Logistic regression on the primary outcome, log-scale predictors, mirroring Test 4's analysis code and model D (both blocks) with the copies term added as defined above. Report every coefficient with 95% intervals. Secondary analyses, fixed in advance: (i) the same model on the secondary outcome; (ii) nested likelihood-ratio tests in both directions (copies block over use+effort; use+effort over copies block), following the version-3 nested check; (iii) cross-validated AUC with paired-bootstrap interval and DeLong test for the copies-vs-no-copies model pair, labelled as an approximation on pooled out-of-fold scores.
+
+## 5. Scoring rules (locked wording)
+
+Applied to the copies coefficient from the primary model, conditional on use and early effort:
+
+- **Dose-and-demand wins** if the coefficient's 95% interval includes 0 **and** sits inside −0.349 to +0.255.
+- **Node Theory wins** if the coefficient is positive **and** its 95% interval excludes 0.
+- **Neither wins** if the point estimate is positive but the interval includes 0, or if the interval excludes 0 on the negative side (a result neither model predicted; reported as such).
+- The use and early-effort coefficients are reported against their transported values (+0.611, +0.882) as a check on transport, not as a win condition for either model.
+- Results on the secondary outcome are reported in full and do not change the primary scoring.
+
+## 6. Known weaknesses, stated in advance
+
+Usefulness remains unmeasured and is the standing confound of every model in this series: a needed package attracts downloads, forks, maintainers and survival together. Fork counts measure repository behaviour, not necessarily independent storage or use of the pattern. Maintainer identity over time must be resolved from names and email addresses in public records; resolution rules are fixed in the analysis code before outcomes are opened, and ambiguous cases are coded by a rule, not by inspection of outcomes. Exit dating from release gaps can misclassify slow-but-alive maintainership; the 24-month rule is a convention, stated here so it can be criticised. One ecosystem (CRAN) is one ecosystem; no general sentence about human patterns is earned by this test alone, whichever way it comes out.
+
+## 7. Conduct
+
+Public data only (CRAN history, CRAN download logs, public repositories). No human subjects. All deviations from this document, and all corrections discovered during the run, are logged in the open, following the correction-log practice of Tests 1–4. Null and unfavourable results are reported with the same prominence as favourable ones. Authorship: Abby Davis. Analysis assistance by AI systems will be disclosed in any report, as in the earlier tests.
+
+**Registration step (not yet taken):** timestamp this document, or a final version of it, in a public registry (OSF) before any data for this design are opened, and cite the registration in any resulting report.
+
+---
+
+*Draft prepared December 24, 2026, from: The Node Theory §7.3–7.4 (version 3 draft); Test 4 report and its version-3 nested-model check (FIX-REPORT, December 23, 2026); Grok's locked dose-and-demand prediction (X, December 24, 2026). Nothing in this draft has been registered or deposited.*
