@@ -55,7 +55,7 @@ Grok's locked statement raises a choice that must be made by the author before r
 - **Originator prominence:** originator's prior CRAN packages before the focal package (Test 4's measure), log scale.
 - **Controls (as Test 4):** dependency count, compiled code (yes/no), birth month.
 
-**Model.** Logistic regression on the primary outcome, mirroring Test 4's analysis code and model D (both blocks) with the copies term added as defined above. **Scale lock:** every count predictor enters as **log(1 + count)** — distinct maintainers will often be zero, and log(0) is undefined; no count enters unlogged, and no other transform is substituted after data are opened. **[TO DECIDE BEFORE REGISTRATION: whether dependents enter the scored model. If they do, the scored copies coefficient is conditional on use, early effort, AND dependents, and Section 5's scoring sentence will be restated to say so before registration.]**
+**Model.** Logistic regression on the primary outcome, mirroring Test 4's analysis code and model D (both blocks) with the copies term added as defined above. **Scale lock:** every count predictor enters as **log(1 + count)** — distinct maintainers will often be zero, and log(0) is undefined; no count enters unlogged, and no other transform is substituted after data are opened. **Dependents decision (author, December 24, 2026): dependents ARE in the scored model** as a covariate, as in Test 4's model D. The scored copies coefficient is therefore conditional on use, early effort, **and dependents**; Section 5 states this in the draft's own words. (The rival's locked quote in Section 2 says "once use and early effort are held fixed" because it transports Test 4's dependents coefficient itself; the quote stands verbatim, and the difference is named here rather than smoothed over.)
 
 **Cohort-year lock.** The cohort start year (2017 if exit data permit, otherwise the most recent closed five-year year) is chosen and recorded in an amendment to this draft **before any outcome data are opened**; the choice, its date, and its reason are logged in the open.
 
@@ -63,7 +63,7 @@ Grok's locked statement raises a choice that must be made by the author before r
 
 ## 5. Scoring rules (locked wording)
 
-Applied to the copies coefficient from the primary model, conditional on use and early effort:
+Applied to the copies coefficient from the primary model, conditional on use, early effort, and dependents (dependents are a covariate in the scored model; see Section 4):
 
 - **Dose-and-demand wins** if the coefficient's 95% interval includes 0 **and** sits inside −0.349 to +0.255.
 - **Node Theory wins** if the coefficient is positive **and** its 95% interval excludes 0.
