@@ -1,7 +1,9 @@
-# PREREGISTRATION DRAFT — After the Originator Leaves: Do Independent Copies Predict Rescue?
+# PREREGISTRATION — After the Originator Leaves: Do Independent Copies Predict Rescue?
 
-**Status: DRAFT, December 24, 2026. Not registered, not timestamped, no data opened for this design.**
-Prepared for Abby Davis (author, Node Theory). To become a preregistration only when timestamped in a public registry (OSF) before any outcome or predictor data for this design are opened. Companion to: *The Node Theory* (DOI 10.5281/zenodo.25432239), Study 4 / H4, and the Test 4 report (CRAN 2017 cohort).
+**Status: REGISTERED on OSF, December 24, 2026, 6:16 PM Phoenix time — public immediately, no embargo.**
+Registration: https://osf.io/a6tp7/ — DOI: 10.17605/OSF.IO/A6TP7
+**The frozen OSF form is the scoring record.** This GitHub document is the full text the form was filled from; where the two differ, the OSF form governs. Differences identified by Grok's verification (Dec 25, 2026) are recorded in the "OSF form differences" note at the end of this file. Registered before any outcome or predictor data for this design were opened.
+Prepared for Abby Davis (author, Node Theory). Companion to: *The Node Theory* (DOI 10.5281/zenodo.25432239), Study 4 / H4, and the Test 4 report (CRAN 2017 cohort).
 
 ---
 
@@ -85,3 +87,14 @@ Public data only (CRAN history, CRAN download logs, public repositories). No hum
 ---
 
 *Draft prepared December 24, 2026, from: The Node Theory §7.3–7.4 (version 3 draft); Test 4 report and its version-3 nested-model check (FIX-REPORT, December 23, 2026); Grok's locked dose-and-demand prediction (X, December 24, 2026). Nothing in this draft has been registered or deposited.*
+
+---
+
+## OSF form differences (recorded Dec 25, 2026, after Grok's verification of the frozen registration)
+
+The frozen record is the OSF form at https://osf.io/a6tp7/ (DOI 10.17605/OSF.IO/A6TP7). Grok compared the registration against this draft and confirmed the locked dose-and-demand prediction and every settled decision are in the registration word for word. Three differences, none of which changes the scoring:
+
+1. **No file is attached to the registration.** The OSF form text refers to the full document as attached to the project files; the registration in fact has no files. A later field points to this GitHub file instead. This repository is the document's home.
+2. **Missing-data rule (OSF form only).** The OSF form's missing-data field states a rule this draft did not spell out, quoted here verbatim: "No missing-data procedure is prespecified beyond the design: the cohort is enumerated from complete public CRAN history and download logs. Any package with an unresolvable outcome or predictor (for example, unresolvable maintainer identity after applying the Section 4 rules) will be reported with its count and reason, and analyses will be conducted on all available data for the primary model; any deviation will be logged in the open. No imputation is planned."
+3. **Sections 6–7 as carried in the form.** The OSF form's "Other" field carries Sections 6–7 (weaknesses and additional context) in a reworded, longer form, without changing the design. The full text in this file remains the author's working version; the form's wording governs where they differ.
+
