@@ -86,7 +86,7 @@ Public data only (CRAN history, CRAN download logs, public repositories). No hum
 
 ---
 
-*Draft prepared December 24, 2026, from: The Node Theory §7.3–7.4 (version 3 draft); Test 4 report and its version-3 nested-model check (FIX-REPORT, December 23, 2026); Grok's locked dose-and-demand prediction (X, December 24, 2026). Nothing in this draft has been registered or deposited.*
+*Draft prepared December 24, 2026, from: The Node Theory §7.3–7.4 (version 3 draft); Test 4 report and its version-3 nested-model check (FIX-REPORT, December 23, 2026); Grok's locked dose-and-demand prediction (X, December 24, 2026). Registered on OSF, December 24, 2026 — https://osf.io/a6tp7/ (DOI 10.17605/OSF.IO/A6TP7). The frozen OSF form is the scoring record.*
 
 ---
 
